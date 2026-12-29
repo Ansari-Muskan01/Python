@@ -14,3 +14,12 @@ data = {
     "Marks": [85, 90, None, 95]
 }
 df = pd.DataFrame(data)
+
+
+df = pd.DataFrame({
+    "Name": ["Amit", "Riya", "Rahul"],
+    "Python": [85, 90, 75],
+    "SQL": [80, 95, 70]
+})
+
+df
